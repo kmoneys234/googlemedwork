@@ -2,3 +2,223 @@
 pharmacology[MeSH Terms]
 nootropics
 omega-3 fatty acids
+ADRB3
+beta-3 adrenergic receptor
+GLP-1R
+GIPR
+GCGR
+glucagon receptor
+AMY1R
+AMY2R
+AMY3R
+amylin receptor
+MC4R
+melanocortin-4 receptor
+LEPR
+leptin receptor
+NPY1R
+NPY2R
+CB1R
+cannabinoid receptor 1
+THRβ
+TRβ
+thyroid hormone receptor beta
+TGR5
+GPBAR1
+FXR
+bile acid receptor
+FGF21
+KLB
+beta-klotho
+lipolysis
+adipogenesis
+white adipose tissue browning
+beiging
+UCP1
+uncoupling protein 1
+non-shivering thermogenesis
+mitochondrial uncoupling
+ATGL
+adipose triglyceride lipase
+HSL
+hormone-sensitive lipase
+resting energy expenditure
+REE
+anorexigenic
+visceral adiposity
+lipid mobilization
+AR
+androgen receptor
+IGF1R
+IGF-1 receptor
+GHR
+growth hormone receptor
+ACVR2B
+ActRIIB
+activin type IIB receptor
+ADRB2
+beta-2 adrenergic receptor
+GHSR1a
+ghrelin receptor
+VDR
+vitamin D receptor
+Piezo1
+muscle protein synthesis
+MPS
+muscle protein breakdown
+MPB
+anabolic resistance
+mTORC1
+p70S6K
+4E-BP1
+PI3K/Akt
+PGC-1α4
+myostatin
+MSTN
+GDF-8
+follistatin
+satellite cell proliferation
+myogenesis
+ubiquitin-proteasome
+MuRF1
+TRIM63
+Atrogin-1
+FBXO32
+FoxO3a
+mechanotransduction
+myofibrillar hypertrophy
+cross-sectional area
+CSA
+SIGMAR1
+Sig-1R
+S1R
+sigma-1 receptor
+BiP
+GRP78
+IP3R3
+IRE1α
+PERK
+NMDAR
+D1R
+D2R
+MOR
+mu-opioid receptor
+Nav channel
+Kv channel
+mitochondria-associated ER membrane
+MAM
+molecular chaperone
+ligand-operated chaperone
+ER stress
+unfolded protein response
+UPR
+calcium homeostasis
+Ca2+ flux
+Sig-1R agonist
+Sig-1R antagonist
+receptor translocation
+neurosteroids
+DHEA
+pregnenolone
+progesterone
+neuroprotection
+synaptogenesis
+autophagic flux
+BDNF
+PPARα
+PPARA
+PPARδ
+PPARβ/δ
+PPARD
+AMPK
+AMP-activated protein kinase
+ERRα
+ERRγ
+estrogen-related receptor
+AdipoR1
+AdipoR2
+adiponectin receptor
+CD36
+FAT
+fatty acid translocase
+FATP
+fatty acid transport protein
+beta-oxidation
+β-oxidation
+fatty acid oxidation
+FAO
+lipid oxidation
+CPT1
+CPT1A
+CPT1B
+carnitine palmitoyltransferase 1
+malonyl-CoA
+ACC inhibition
+acetyl-CoA carboxylase
+MCD
+malonyl-CoA decarboxylase
+PGC-1α
+PPARGC1A
+SIRT1
+SIRT3
+mitochondrial biogenesis
+respiratory exchange ratio
+RER
+respiratory quotient
+RQ
+indirect calorimetry
+metabolic flexibility
+Randle cycle
+PDK4
+ketogenesis
+acyl-CoA dehydrogenase
+LCAD
+VLCAD
+GABAA
+AMPAR
+ampakines
+mGluR2
+mGluR4
+mGluR5
+α7-nAChR
+M1
+M4
+CaSR
+positive allosteric modulator
+allosteric potentiator
+ago-PAM
+pure PAM
+allosteric binding site
+orthosteric site
+cooperativity
+probe dependence
+biased allosteric modulation
+subtype selectivity
+EC50 shift
+Emax potentiation
+ceiling effect
+activity-dependent
+operational model of allosterism
+mGluR1
+mGluR2/3
+GluN2B
+α5-GABAA
+CRFR1
+CCR5
+calcilytics
+5-HT2A
+negative allosteric modulator
+allosteric inhibitor
+partial NAM
+SAM
+silent allosteric modulator
+negative cooperativity
+non-competitive antagonism
+insurmountable antagonism
+allosteric pocket
+cryptic pocket
+bitopic ligand
+biased NAM
+IC50
+Emax depression
+rightward shift
