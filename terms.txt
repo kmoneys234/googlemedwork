@@ -1,0 +1,4 @@
+# Add one PubMed search query per line
+pharmacology[MeSH Terms]
+nootropics
+omega-3 fatty acids
