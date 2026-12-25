@@ -1,6 +1,0 @@
-├── .github/
-│   └── workflows/
-│       └── daily_pubmed.yml
-├── pubmed_to_discord.py
-├── requirements.txt
-└── terms.txt
